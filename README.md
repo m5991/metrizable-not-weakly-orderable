@@ -17,7 +17,9 @@ Section 6) for metrizable spaces:
 [X]³ also has a continuous selection?
 
 The answer is no. We found no earlier answer. The space contains arcs. So the question for
-*zero-dimensional* metrizable spaces is **not** answered here.
+*zero-dimensional* metrizable spaces is **not** answered here. It is answered, also
+in the negative, in
+[zero-dimensional-not-weakly-orderable](https://github.com/m5991/zero-dimensional-not-weakly-orderable).
 
 It is also an example for the weak orderability problem of J. van Mill and E. Wattel (1981): is every
 space with a continuous weak selection weakly orderable? The answer "no" is due to M. Hrušák and I.
