@@ -1,0 +1,6 @@
+A complete metric space with a continuous weak selection that is not weakly orderable
+
+This repository contains three definitions (IsSelection, HasSelection, finiteFamily)
+copied unchanged from Formal Conjectures, https://github.com/google-deepmind/formal-conjectures,
+file FormalConjectures/Books/OpenProblemsInTopologyII/Chapter17.lean,
+Copyright 2026 The Formal Conjectures Authors, Apache License, Version 2.0.

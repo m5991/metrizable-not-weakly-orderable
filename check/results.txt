@@ -1,0 +1,22 @@
+Output of our run on 30 December 2026 (Lean 4.36.0, Mathlib v4.36.0).
+
+$ ./check/run.sh --no-cache-get
+== 1. Lean: compile the file and print the axioms
+⚠ [18250/18252] Built NotOrderable (16s)
+warning: NotOrderable.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: NotOrderable.lean:1082:0: 'ArcSpace.exists_complete_space' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NotOrderable.lean:1083:0: 'ArcSpace.question_48_metrizable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NotOrderable.lean:1084:0: 'ArcSpace.weak_orderability_metrizable' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18251/18252] Ran NotOrderable:irArts
+warning: NotOrderable.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (18252 jobs).
+== 2. Lean's own kernel again, reading the compiled file (leanchecker-paranoid)
+accepted
+== 3. nanoda, an independent kernel written in Rust, on the exported proof
+Checked 19760 declarations with no errors
+The statements as nanoda reads them are in check/nanoda_statements.txt
+
+$ python3 check/definitions.py Chapter17.lean
+IsSelection: identical
+HasSelection: identical
+finiteFamily: identical
